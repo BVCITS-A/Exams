@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Question Papers | <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Question Papers | BVCITS(A) Examinations</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to Global Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* BVCITS(A) Specific Filter Styling */
+        .au-filter-section {
+            background: #ffffff;
+            border: 1px solid var(--border-color, #e2e8f0);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .au-filter-row {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .au-filter-label {
+            width: 130px;
+            font-weight: 700;
+            color: #0f2c59;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding-top: 4px;
+        }
+
+        .au-filter-label::before {
+            content: "•";
+            color: #f59e0b;
+            font-size: 1.2rem;
+        }
+
+        .au-pills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .au-pill-btn {
+            padding: 6px 14px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            color: #334155;
+            border-radius: 20px;
+            font-size: 0.83rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .au-pill-btn:hover {
+            border-color: #0f2c59;
+            color: #0f2c59;
+            background: #f1f5f9;
+        }
+
+        .au-pill-btn.active {
+            background: #0f2c59;
+            color: #ffffff;
+            border-color: #0f2c59;
+            font-weight: 600;
+        }
+
+        .au-sem-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            border-bottom: 2px solid #e2e8f0;
+            margin-bottom: 25px;
+            padding-bottom: 5px;
+        }
+
+        .au-sem-btn {
+            padding: 8px 16px;
+            background: transparent;
+            border: none;
+            border-bottom: 3px solid transparent;
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: #64748b;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .au-sem-btn:hover, .au-sem-btn.active {
+            color: #0f2c59;
+            border-bottom-color: #f59e0b;
+        }
+
+        .exam-session-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+        }
+
+        .exam-session-header {
+            background: #0f2c59;
+            color: #ffffff;
+            padding: 12px 20px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .exam-session-header i {
+            color: #f59e0b;
+        }
+
+        .au-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .au-table th {
+            background: #f1f5f9;
+            color: #0f2c59;
+            font-weight: 600;
+            padding: 12px 20px;
+            text-align: left;
+            font-size: 0.88rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .au-table td {
+            padding: 12px 20px;
+            font-size: 0.88rem;
+            color: #1e293b;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .au-table tr:hover {
+            background: #f8fafc;
+        }
+
+        .btn-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            background: #1e3a8a;
+            color: #ffffff;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .btn-action:hover {
+            background: #0f2c59;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</span>
+            <span><i class="fa-solid fa-phone"></i> +91 9505174999</span>
+            <span><i class="fa-solid fa-location-dot"></i> Amalapuram, 533221</span>
+        </div>
+        <div class="top-bar-links">
+            <a href="results.html"><i class="fa-solid fa-user-graduate"></i> Student Login</a>
+            <a href="#"><i class="fa-solid fa-lock"></i> Staff Login</a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo"><img src="./images/logo.jpeg" alt="BVCITS Logo"> </i></div>
+                <div class="brand-text">
+                    <h1>B V C Institute of Technology & Science(A)</h1>
+                    <p><b><center>(An Autonomoud Institution)</center></b></p>
+                    <p>Contorller of Examinations</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html">Notification</a></li>
+                    <li><a href="model-question-papers.html">Model Papers</a></li>
+                    <li><a href="old-question-papers.html" class="active">Old Papers</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title Banner -->
+    <div class="page-banner">
+        <div class="banner-content">
+            <h2>Old Question Papers</h2>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="index.html">Examinations</a> / <span>Old Question Papers</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="main-container">
+        
+        <!-- Left Navigation Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-title">Examinations Menu</div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fa-solid fa-circle-info"></i> Overview</a></li>
+                <li><a href="examination-notification.html"><i class="fa-solid fa-bullhorn"></i> Examination Notification</a></li>
+                <li><a href="model-question-papers.html"><i class="fa-solid fa-file-lines"></i> Model Question Papers</a></li>
+                <li><a href="old-question-papers.html" class="active"><i class="fa-solid fa-folder-open"></i> Old Question Papers</a></li>
+                <li><a href="results.html"><i class="fa-solid fa-chart-column"></i> Results</a></li>
+                <li><a href="team.html"><i class="fa-solid fa-users"></i> Team</a></li>
+            </ul>
+        </aside>
+
+        <!-- Right Main Content Area -->
+        <main class="content-card">
+            
+            <div class="section-header">
+                <h3><i class="fa-solid fa-folder-open"></i> Old Question Papers</h3>
+            </div>
+
+            <!-- Aditya University Style Filter Controls -->
+            <div class="au-filter-section">
+                
+                <!-- Regulation Filter -->
+                <div class="au-filter-row">
+                    <div class="au-filter-label">Regulation</div>
+                    <div class="au-pills-container" id="reg-pills">
+                        <button class="au-pill-btn active" onclick="filterReg(this, 'all')">All</button>
+                        <button class="au-pill-btn" onclick="filterReg(this, 'BR26')">BR26</button>
+                        <button class="au-pill-btn" onclick="filterReg(this, 'BR25')">BR25</button>
+                        <button class="au-pill-btn" onclick="filterReg(this, 'BR24')">BR24</button>
+                        <button class="au-pill-btn" onclick="filterReg(this, 'BR23')">BR23</button>
+
+                    </div>
+                </div>
+
+                <!-- Program Filter -->
+                <div class="au-filter-row">
+                    <div class="au-filter-label">Program</div>
+                    <div class="au-pills-container" id="prog-pills">
+                        <button class="au-pill-btn active" onclick="filterProg(this, 'all')">All</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'btech')">B.Tech</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'mtech')">M.Tech</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'mba')">MBA</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'mca')">MCA</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'bca')">BCA</button>
+                        <button class="au-pill-btn" onclick="filterProg(this, 'bba')">BBA</button>
+
+                    </div>
+                </div>
+
+                <!-- Live Search Box -->
+                <div style="margin-top: 15px;">
+                    <input type="text" id="au-search-input" placeholder="🔍 Search Subject Name..." onkeyup="filterAuOldPapers()" style="width: 100%; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.88rem; outline: none;">
+                </div>
+
+            </div>
+
+            <!-- Semester Navigation Tabs -->
+            <div class="au-sem-nav" id="sem-tabs">
+                <button class="au-sem-btn active" onclick="filterSem(this, 'all')">All Semesters</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem1')">I - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem2')">II - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem3')">III - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem4')">IV - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem5')">V - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem6')">VI - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem7')">VII - Semester</button>
+                <button class="au-sem-btn" onclick="filterSem(this, 'sem8')">VIII - Semester</button>
+            </div>
+
+            <!-- EXAMINATION SESSION 1 -->
+            <div class="exam-session-card" data-reg="BR23" data-prog="btech" data-sem="sem1">
+                <div class="exam-session-header">
+                    <i class="fa-solid fa-file-pdf"></i> B.Tech - I Semester End Examinations Regular - Dec 2024
+                </div>
+                <table class="au-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 75%;">Subject Name</th>
+                            <th style="width: 25%; text-align: center;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Linear algebra and calculus</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Crop production and protection technologies</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Programming for problem solving using c</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Solid state physics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Introduction to agricultural engineering</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Basic electrical gadgets and instruments</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Applied chemistry</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Modern physics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Agricultural informatics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Basic electrical and electronics engineering</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Geology & sedimentology for petroleum engineers</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- EXAMINATION SESSION 2 -->
+            <div class="exam-session-card" data-reg="BR24" data-prog="btech" data-sem="sem1">
+                <div class="exam-session-header" style="background: #1e3a8a;">
+                    <i class="fa-solid fa-file-pdf"></i> B.Tech - I Semester End Examinations Supplementary - April 2025
+                </div>
+                <table class="au-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 75%;">Subject Name</th>
+                            <th style="width: 25%; text-align: center;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Crop Production and Protection Technologies</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Linear Algebra & Calculus</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Programming for Problem Solving Using C</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Introduction to Agricultural Engineering</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Solid State Physics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Basic Electrical Gadgets and Instruments</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Applied Chemistry</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Modern Physics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Agricultural Informatics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Basic Electrical & Electronics Engineering</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Geology & Sedimentology for Petroleum Engineers</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- EXAMINATION SESSION 3 -->
+            <div class="exam-session-card" data-reg="BR24" data-prog="btech" data-sem="sem2">
+                <div class="exam-session-header" style="background: #334155;">
+                    <i class="fa-solid fa-file-pdf"></i> B.Tech - I Semester End Examinations Supplementary - Dec 2025
+                </div>
+                <table class="au-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 75%;">Subject Name</th>
+                            <th style="width: 25%; text-align: center;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Agricultural Informatics</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Applied Chemistry</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Basic Electrical And Electronics Engineering</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Linear Algebra And Calculus</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                        <tr><td>Programming For Problem Solving Using C</td><td style="text-align: center;"><a href="#" class="btn-action"><i class="fa-solid fa-download"></i> View</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Official Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>BVCITS</h4>
+                <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">
+                    Amalapuram, Konaseema District, Andhra Pradesh, India - 533221.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Examinations</h4>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html">Examination Notification</a></li>
+                    <li><a href="model-question-papers.html">Model Question Papers</a></li>
+                    <li><a href="old-question-papers.html">Old Question Papers</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 9505174999</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 BVCITS(A). All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Interactive Filter Script -->
+    <script>
+        let currentReg = 'all';
+        let currentProg = 'all';
+        let currentSem = 'all';
+
+        function filterReg(btn, value) {
+            document.querySelectorAll('#reg-pills .au-pill-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentReg = value;
+            filterAuOldPapers();
+        }
+
+        function filterProg(btn, value) {
+            document.querySelectorAll('#prog-pills .au-pill-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentProg = value;
+            filterAuOldPapers();
+        }
+
+        function filterSem(btn, value) {
+            document.querySelectorAll('#sem-tabs .au-sem-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentSem = value;
+            filterAuOldPapers();
+        }
+
+        function filterAuOldPapers() {
+            let searchText = document.getElementById('au-search-input').value.toLowerCase();
+            let cards = document.querySelectorAll('.exam-session-card');
+
+            cards.forEach(card => {
+                let regMatch = (currentReg === 'all' || card.getAttribute('data-reg') === currentReg);
+                let progMatch = (currentProg === 'all' || card.getAttribute('data-prog') === currentProg);
+                let semMatch = (currentSem === 'all' || card.getAttribute('data-sem') === currentSem);
+                
+                let textContent = card.innerText.toLowerCase();
+                let searchMatch = textContent.indexOf(searchText) > -1;
+
+                if (regMatch && progMatch && semMatch && searchMatch) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

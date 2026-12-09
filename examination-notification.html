@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examination Notifications | BVCITS(A)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</span>
+            <span><i class="fa-solid fa-phone"></i> +91 95051749999</span>
+             <span><i class="fa-solid fa-location-dot"></i> Amalapuram, 533221</span>
+        </div>
+        <div class="top-bar-links">
+            <a href="results.html"><i class="fa-solid fa-user-graduate"></i> Student Results</a>
+            <a href="#"><i class="fa-solid fa-lock"></i> Staff Login</a>
+        </div>
+    </div>
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo"><img src="./images/logo.jpeg" alt="BVCITS Logo"> </i></div>
+                <div class="brand-text"><h1>B V C Institute of Technology & Science(A)</h1>
+                    <p><b><center>(An Autonomoud Institution)</center></b></p>
+                    <p>Contorller of Examinations</p></div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html" class="active">Notifications</a></li>
+                    <li><a href="model-question-papers.html">Model Papers</a></li>
+                    <li><a href="old-question-papers.html">Old Papers</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="banner-content">
+            <h2>Examination Notifications</h2>
+            <div class="breadcrumb"><a href="index.html">Home</a> / <span>Notifications</span></div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="sidebar-title">Examinations Menu</div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fa-solid fa-circle-info"></i> Overview</a></li>
+                <li><a href="examination-notification.html" class="active"><i class="fa-solid fa-bullhorn"></i> Exam Notifications</a></li>
+                <li><a href="model-question-papers.html"><i class="fa-solid fa-file-lines"></i> Model Question Papers</a></li>
+                <li><a href="old-question-papers.html"><i class="fa-solid fa-folder-open"></i> Old Question Papers</a></li>
+                <li><a href="results.html"><i class="fa-solid fa-chart-column"></i> Results & Revaluation</a></li>
+                <li><a href="team.html"><i class="fa-solid fa-users"></i> Examination Team</a></li>
+            </ul>
+        </aside>
+
+        <main class="content-card">
+            <div class="section-header">
+                <h3><i class="fa-solid fa-bullhorn"></i> Examination Notifications & Circulars</h3>
+            </div>
+
+            <div class="filter-wrapper">
+                <div class="filter-grid">
+                    <div class="filter-group">
+                        <label>Program / Degree:</label>
+                        <select id="filter-program" onchange="filterNotifications()">
+                            <option value="all">All Programs</option>
+                            <option value="btech">B.Tech (UG)</option>
+                            <option value="mtech">M.Tech / MBA (PG)</option>
+                            <option value="bcabba">BCA / BBA</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Regulation:</label>
+                        <select id="filter-regulation" onchange="filterNotifications()">
+                            <option value="all">All Regulations</option>
+                            <option value="br23">BR23 Regulation</option>
+                            <option value="br24">BR24 Regulation</option>
+                            <option value="br25">BR25 Regulation</option>
+                            <option value="br26">BR26 Regulation</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Type:</label>
+                        <select id="filter-type" onchange="filterNotifications()">
+                            <option value="all">All Types</option>
+                            <option value="fee">Exam Fee Circular</option>
+                            <option value="timetable">Time Table</option>
+                            <option value="revaluation">Revaluation</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Search Keyword:</label>
+                        <input type="text" id="notif-search" placeholder="Type to search..." onkeyup="filterNotifications()">
+                    </div>
+                </div>
+            </div>
+
+            <table class="custom-table" id="notif-table">
+                <thead>
+                    <tr><th>Date</th><th>Notification Title</th><th>Details</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                    <tr data-program="btech" data-regulation="br23" data-type="timetable">
+                        <td>15-Oct-2026</td>
+                        <td>B.Tech III & V Semester End Examination Time Table <span class="badge badge-new">New</span></td>
+                        <td><span class="badge badge-tag">B.Tech | BR23</span></td>
+                        <td><button class="btn-sm"><i class="fa-solid fa-download"></i> View PDF</button></td>
+                    </tr>
+                    <tr data-program="btech" data-regulation="br25" data-type="fee">
+                        <td>10-Oct-2026</td>
+                        <td>Regular & Supplementary Examination Fee Circular - 2026-27 <span class="badge badge-imp">Important</span></td>
+                        <td><span class="badge badge-tag">B.Tech | BR25</span></td>
+                        <td><button class="btn-sm"><i class="fa-solid fa-download"></i> View PDF</button></td>
+                    </tr>
+                    <tr data-program="mtech" data-regulation="br25" data-type="revaluation">
+                        <td>02-Oct-2026</td>
+                        <td>MBA / MCA II Semester Revaluation Results Circular</td>
+                        <td><span class="badge badge-tag">PG | BR25</span></td>
+                        <td><button class="btn-sm"><i class="fa-solid fa-download"></i> View PDF</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <footer><div class="footer-bottom">&copy; 2026 BVCITS Examinations Branch.</div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

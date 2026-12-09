@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Question Papers | BVCITS(A)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+      <div class="top-bar">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</span>
+            <span><i class="fa-solid fa-phone"></i> +91 95051749999</span>
+             <span><i class="fa-solid fa-location-dot"></i> Amalapuram, 533221</span>
+        </div>
+        <div class="top-bar-links">
+            <a href="results.html"><i class="fa-solid fa-user-graduate"></i> Student Results</a>
+            <a href="#"><i class="fa-solid fa-lock"></i> Staff Login</a>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo"><img src="./images/logo.jpeg" alt="BVCITS Logo"> </i></div>
+                <div class="brand-text"><h1>B V C Institute of Technology & Science(A)</h1>
+                    <p><b><center>(An Autonomoud Institution)</center></b></p>
+                    <p>Controller of Examinations</p></div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html">Notifications</a></li>
+                    <li><a href="model-question-papers.html" class="active">Model Papers</a></li>
+                    <li><a href="old-question-papers.html">Old Papers</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="banner-content">
+            <h2>Model Question Papers</h2>
+            <div class="breadcrumb"><a href="index.html">Home</a> / <span>Model Question Papers</span></div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="sidebar-title">Examinations Menu</div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fa-solid fa-circle-info"></i> Overview</a></li>
+                <li><a href="examination-notification.html"><i class="fa-solid fa-bullhorn"></i>Examination Notifications</a></li>
+                <li><a href="model-question-papers.html" class="active"><i class="fa-solid fa-file-lines"></i> Model Question Papers</a></li>
+                <li><a href="old-question-papers.html"><i class="fa-solid fa-folder-open"></i> Old Question Papers</a></li>
+                <li><a href="results.html"><i class="fa-solid fa-chart-column"></i> Results </a></li>
+                <li><a href="team.html"><i class="fa-solid fa-users"></i> Examination Team</a></li>
+            </ul>
+        </aside>
+
+        <main class="content-card">
+            <div class="section-header">
+                <h3><i class="fa-solid fa-file-lines"></i> Model Question Papers</h3>
+            </div>
+
+            <div class="filter-wrapper">
+                <div class="pills-group">
+                    <div class="pills-title">Select Regulation:</div>
+                    <div class="pills-container" id="reg-pills">
+                        <button class="pill-btn active" onclick="selectRegulation(this, 'all')">All Regulations</button>
+                        <button class="pill-btn" onclick="selectRegulation(this, 'BR26')">BR26</button>
+                        <button class="pill-btn" onclick="selectRegulation(this, 'BR25')">BR25</button>
+                        <button class="pill-btn" onclick="selectRegulation(this, 'BR24')">BR24</button>
+                        <button class="pill-btn" onclick="selectRegulation(this, 'BR23')">BR23</button>
+                    </div>
+                </div>
+
+                <div class="pills-group">
+                    <div class="pills-title">Select Program:</div>
+                    <div class="pills-container" id="prog-pills">
+                        <button class="pill-btn active" onclick="selectProgram(this, 'all')">All Programs</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'btech')">B.Tech</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'mtech')">M.Tech</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'mba')">MBA</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'mca')">MCA</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'bba')">BBA</button>
+                        <button class="pill-btn" onclick="selectProgram(this, 'bca')">BCA</button>
+
+                    </div>
+                </div>
+
+                <input type="text" id="paper-search" class="filter-group" style="width: 100%; margin-top: 10px; padding: 9px; border: 1px solid var(--border-color); border-radius: 6px;" placeholder="🔍 Search Subject Name..." onkeyup="filterQuestionPapers()">
+            </div>
+
+            <div class="sem-tabs-container" id="sem-tabs">
+                <button class="sem-tab-btn active" onclick="selectSemester(this, 'all')">All Semesters</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem1')">Semester I</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem2')">Semester II</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem3')">Semester III</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem4')">Semester IV</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem5')">Semester V</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem6')">Semester VI</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem7')">Semester VII</button>
+                <button class="sem-tab-btn" onclick="selectSemester(this, 'sem8')">Semester VIII</button>
+
+            </div>
+
+            <table class="custom-table" id="papers-table">
+                <thead>
+                    <tr><th>S.No</th><th>Subject Name</th><th>Branch</th><th>Regulation</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                    <tr data-reg="BR26" data-prog="btech" data-sem="sem1">
+                        <td>1</td><td>Programming for Problem Solving using C</td><td>CSE / IT</td><td><span class="badge badge-tag">BR26 | Sem-I</span></td>
+                        <td><button class="btn-sm"><i class="fa-solid fa-download"></i> PDF</button></td>
+                    </tr>
+                    <tr data-reg="BR25" data-prog="btech" data-sem="sem2">
+                        <td>2</td><td>Data Structures & Algorithms</td><td>AI & ML</td><td><span class="badge badge-tag">BR25 | Sem-II</span></td>
+                        <td><button class="btn-sm"><i class="fa-solid fa-download"></i> PDF</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <footer><div class="footer-bottom">&copy; 2026 BVCITS Examinations Branch.</div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

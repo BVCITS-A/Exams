@@ -1,0 +1,877 @@
+/* ==========================================================
+BVCITS(A) EXAMINATIONS PORTAL - VIBRANT MODERN STYLESHEET
+========================================================== */
+
+:root {
+/* Primary Colors & Gradients */
+--primary-dark: #0b192c;
+--primary-color: #0f2c59;
+--primary-gradient: linear-gradient(135deg, #0f2c59 0%, #1e3a8a 50%, #2563eb 100%);
+--accent-gradient: linear-gradient(135deg, #ff9f43 0%, #ff5252 100%);
+--cyan-gradient: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+
+/* Accent & Highlight Colors */
+--accent-color: #f59e0b;
+--accent-hover: #d97706;
+--cyan-bright: #0284c7;
+--emerald-green: #10b981;
+--crimson-red: #ef4444;
+
+/* Backgrounds & Card Tones */
+--light-bg: #f1f5f9;
+--card-bg: #ffffff;
+--card-hover-bg: #f8fafc;
+
+/* Typography Colors */
+--dark-text: #0f172a;
+--light-text: #475569;
+--border-color: #cbd5e1;
+
+/* Box Shadows & Glow Effects */
+--shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+--shadow-md: 0 4px 12px rgba(15, 44, 89, 0.08);
+--shadow-lg: 0 10px 25px -5px rgba(30, 58, 138, 0.18);
+--glow-blue: 0 0 15px rgba(59, 130, 246, 0.35);
+
+
+}
+
+{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+background-color: var(--light-bg);
+color: var(--dark-text);
+line-height: 1.6;
+overflow-x: hidden;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+/* ==========================================================
+
+TOP ANNOUNCEMENT BAR
+========================================================== */
+.top-bar {
+background: linear-gradient(90deg, #071325 0%, #0f2c59 50%, #1e3a8a 100%);
+color: #f1f5f9;
+font-size: 0.82rem;
+padding: 10px 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 12px;
+border-bottom: 2px solid rgba(245, 158, 11, 0.4);
+}
+
+.top-bar-info span {
+margin-right: 20px;
+display: inline-flex;
+align-items: center;
+gap: 6px;
+}
+
+.top-bar-info i {
+color: var(--accent-color);
+font-size: 0.9rem;
+}
+
+.top-bar-links {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.top-bar-links a {
+color: #e2e8f0;
+font-weight: 500;
+padding: 3px 10px;
+border-radius: 15px;
+background: rgba(255, 255, 255, 0.1);
+transition: all 0.3s ease;
+}
+
+.top-bar-links a:hover {
+color: #ffffff;
+background: var(--accent-color);
+box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+}
+
+/* ==========================================================
+2. HEADER & NAVIGATION
+========================================================== */
+header {
+background: var(--card-bg);
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+position: sticky;
+top: 0;
+z-index: 1000;
+border-bottom: 1px solid var(--border-color);
+}
+
+.header-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 12px 5%;
+}
+
+.brand {
+display: flex;
+align-items: center;
+gap: 16px;
+}
+
+.brand-logo {
+width: 80px;
+height: 85px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-shrink: 0;
+overflow: hidden;
+background: #ffffff;
+border: 3px solid var(--primary-color);
+box-shadow: 0 0 10px rgba(15, 44, 89, 0.2);
+padding: 3px;
+}
+
+.brand-logo img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+
+/* --- Brand Text Container & Tight Spacing --- */
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px; /* College Name mariyu Subtitle madhya exact gap 2px matrame untundi */
+}
+
+/* College Name (Heading) */
+.brand-text h1 {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.15; /* Vertical line height ni compact chesamu */
+    font-size: 1.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #0f2c59;
+}
+
+/* Subtitle (An Autonomous Institution / Controller of Examinations) */
+.brand-text p {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #1e3a8a; /* Soft Deep Blue Accent */
+}
+
+nav ul {
+display: flex;
+list-style: none;
+gap: 8px;
+}
+
+nav ul li a {
+font-weight: 600;
+font-size: 0.88rem;
+color: var(--dark-text);
+padding: 8px 16px;
+border-radius: 20px;
+transition: all 0.3s ease;
+display: inline-block;
+}
+
+nav ul li a.active, nav ul li a:hover {
+color: #ffffff;
+background: var(--primary-gradient);
+box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3);
+}
+
+/* ==========================================================
+3. PAGE BANNER
+========================================================== */
+/* --- Page Banner (Height Tagginchi Modern Compact Styling) --- */
+.page-banner {
+    background: linear-gradient(135deg, #0f2c59 0%, #1e3a8a 100%); /* Elegant Dark Blue Gradient */
+    color: #ffffff;
+    padding: 16px 5%; /* Banner height taggadaniki padding 40px nunchi 16px ki tagginchamu */
+    border-bottom: 3px solid #f59e0b; /* Compact Amber Gold Border */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.banner-content h2 {
+    font-size: 1.35rem; /* Heading text size konchem compact ga maarchamu */
+    margin-bottom: 2px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+}
+
+.breadcrumb {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+.breadcrumb a {
+    color: #fbbf24;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+text-decoration: underline;
+}
+
+/* ==========================================================
+4. LAYOUT & SIDEBAR
+========================================================== */
+.main-container {
+padding: 35px 5%;
+display: grid;
+grid-template-columns: 280px 1fr;
+gap: 30px;
+}
+
+/* --- Examinations Menu (Sidebar) Complete Background Color Change --- */
+.sidebar {
+    background: linear-gradient(180deg, #0f2c59 0%, #6b82c2 100%) !important; /* Royal Dark Blue Gradient Background */
+    border: 1px solid #3f5eb3 !important;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 44, 89, 0.25);
+    padding: 20px 0;
+    overflow: hidden;
+}
+
+/* Sidebar Title (EXAMINATIONS MENU) */
+.sidebar-title {
+    color: #f59e0b !important; /* Bright Amber Gold Title */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
+    padding: 0 20px 15px 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Menu Items Text & Icons */
+.sidebar-menu li a {
+    color: #e2e8f0 !important; /* White / Light Slate Text */
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu li a i {
+    color: #fbbf24 !important; /* Gold Icon Color */
+}
+
+/* Hover & Active Selected Item State */
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    background: rgba(255, 255, 255, 0.15) !important; /* Light Glass Highlight */
+    color: #ffffff !important;
+    border-left: 4px solid #f59e0b !important; /* Amber Gold Left Accent Bar */
+    font-weight: 600;
+}
+
+.sidebar-widget {
+margin: 25px 20px 0 20px;
+padding: 16px;
+background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+border-left: 4px solid var(--accent-color);
+border-radius: 8px;
+font-size: 0.85rem;
+box-shadow: var(--shadow-sm);
+}
+
+.sidebar-widget h4 {
+color: #92400e;
+margin-bottom: 6px;
+font-size: 0.95rem;
+font-weight: 700;
+}
+
+/* ==========================================================
+5. MAIN CONTENT CARD & HEADERS
+========================================================== */
+.content-card {
+background: var(--card-bg);
+padding: 32px;
+border-radius: 12px;
+box-shadow: var(--shadow-md);
+border: 1px solid var(--border-color);
+}
+
+.section-header {
+border-bottom: 2px solid var(--light-bg);
+padding-bottom: 14px;
+margin-bottom: 25px;
+}
+
+.section-header h3 {
+font-size: 1.4rem;
+color: var(--primary-color);
+display: flex;
+align-items: center;
+gap: 12px;
+font-weight: 700;
+}
+
+.section-header h3 i {
+color: #2563eb;
+}
+
+/* ==========================================================
+6. COE MESSAGE SECTION (OVERVIEW)
+========================================================== */
+.coe-message {
+display: flex;
+align-items: center;
+gap: 22px;
+background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+border: 1px solid #cbd5e1;
+border-left: 5px solid var(--primary-color);
+padding: 22px;
+border-radius: 10px;
+margin: 25px 0;
+box-shadow: var(--shadow-sm);
+}
+
+.coe-photo {
+width: 125px;
+height: 125px;
+flex-shrink: 0;
+border-radius: 50%;
+overflow: hidden;
+border: 3px solid #2563eb;
+box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.coe-photo img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center 20%;
+display: block;
+}
+
+.coe-details h4 {
+color: var(--primary-color);
+font-size: 1.1rem;
+font-weight: 700;
+}
+
+.coe-name {
+color: #2563eb;
+font-weight: 600;
+font-size: 0.92rem;
+display: block;
+margin-top: 2px;
+}
+
+.coe-quote {
+font-style: italic;
+font-size: 0.9rem;
+margin-top: 10px;
+color: #334155;
+background: #ffffff;
+padding: 10px 15px;
+border-radius: 6px;
+border-left: 3px solid var(--accent-color);
+}
+
+/* ==========================================================
+7. CARDS & GRID LAYOUTS
+========================================================== */
+.grid-2 {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 22px;
+margin-top: 25px;
+}
+
+.feature-card {
+padding: 24px;
+border: 1px solid var(--border-color);
+border-radius: 12px;
+background: #ffffff;
+position: relative;
+overflow: hidden;
+transition: all 0.3s ease;
+}
+
+.feature-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 4px;
+background: linear-gradient(90deg, #2563eb, #f59e0b);
+}
+
+.feature-card:hover {
+transform: translateY(-5px);
+box-shadow: var(--shadow-lg);
+border-color: #93c5fd;
+}
+
+.feature-card i {
+font-size: 2rem;
+color: #2563eb;
+margin-bottom: 12px;
+display: inline-block;
+}
+
+.feature-card h4 {
+font-size: 1.05rem;
+color: var(--primary-color);
+margin-bottom: 8px;
+font-weight: 700;
+}
+
+.feature-card p {
+font-size: 0.88rem;
+color: var(--light-text);
+}
+
+/* Team Cards */
+.team-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+gap: 25px;
+margin-top: 25px;
+}
+
+.team-card {
+background: #ffffff;
+border: 1px solid var(--border-color);
+border-radius: 12px;
+padding: 22px 16px;
+text-align: center;
+position: relative;
+overflow: hidden;
+box-shadow: var(--shadow-sm);
+transition: all 0.3s ease;
+}
+
+.team-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 4px;
+background: var(--primary-gradient);
+}
+
+.team-card:hover {
+transform: translateY(-6px);
+box-shadow: var(--shadow-lg);
+border-color: #3b82f6;
+}
+
+.team-avatar {
+width: 115px;
+height: 115px;
+margin: 0 auto 16px;
+border-radius: 50%;
+overflow: hidden;
+border: 3px solid #2563eb;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-avatar img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center top;
+display: block;
+}
+
+.team-card h4 {
+font-size: 1rem;
+color: var(--primary-color);
+font-weight: 700;
+line-height: 1.3;
+}
+
+.team-card span {
+font-size: 0.83rem;
+color: #2563eb;
+font-weight: 600;
+display: block;
+margin: 6px 0;
+}
+
+.team-card p {
+font-size: 0.82rem;
+color: var(--light-text);
+}
+
+/* ==========================================================
+8. FILTERS, SEARCH & PILLS
+========================================================== */
+.filter-wrapper, .au-filter-section {
+background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+border: 1px solid var(--border-color);
+border-radius: 10px;
+padding: 20px;
+margin-bottom: 25px;
+box-shadow: inset 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.filter-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 16px;
+}
+
+.filter-group label {
+display: block;
+font-size: 0.83rem;
+font-weight: 700;
+color: var(--primary-color);
+margin-bottom: 6px;
+}
+
+.filter-group select, .filter-group input, #au-search-input, #notif-search, #paper-search, #result-search-input {
+width: 100%;
+padding: 10px 14px;
+border: 1px solid #cbd5e1;
+border-radius: 6px;
+font-size: 0.88rem;
+outline: none;
+background: #ffffff;
+transition: all 0.25s ease;
+}
+
+.filter-group select:focus, .filter-group input:focus, #au-search-input:focus, #paper-search:focus, #result-search-input:focus {
+border-color: #2563eb;
+box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Pills & Semesters Filter */
+.au-filter-row, .pills-group {
+display: flex;
+align-items: flex-start;
+margin-bottom: 14px;
+flex-wrap: wrap;
+gap: 10px;
+}
+
+.au-filter-label, .pills-title {
+width: 130px;
+font-weight: 700;
+color: var(--primary-color);
+font-size: 0.88rem;
+display: flex;
+align-items: center;
+gap: 6px;
+padding-top: 5px;
+}
+
+.au-filter-label::before {
+content: "•";
+color: var(--accent-color);
+font-size: 1.3rem;
+}
+
+.au-pills-container, .pills-container {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+flex: 1;
+}
+
+.au-pill-btn, .pill-btn {
+padding: 6px 15px;
+background: #ffffff;
+border: 1px solid #cbd5e1;
+color: #334155;
+border-radius: 20px;
+font-size: 0.83rem;
+font-weight: 500;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+
+.au-pill-btn:hover, .pill-btn:hover {
+border-color: #2563eb;
+color: #2563eb;
+background: #eff6ff;
+}
+
+.au-pill-btn.active, .pill-btn.active {
+background: var(--primary-gradient) !important;
+color: #ffffff !important;
+border-color: transparent !important;
+font-weight: 600;
+box-shadow: 0 3px 8px rgba(30, 58, 138, 0.25);
+}
+
+/* Sem Tabs Nav */
+.au-sem-nav, .sem-tabs-container {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+border-bottom: 2px solid #cbd5e1;
+margin-bottom: 25px;
+padding-bottom: 2px;
+}
+
+.au-sem-btn, .sem-tab-btn {
+padding: 8px 16px;
+background: transparent;
+border: none;
+border-bottom: 3px solid transparent;
+font-size: 0.88rem;
+font-weight: 600;
+color: #64748b;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+
+.au-sem-btn:hover, .sem-tab-btn:hover,
+.au-sem-btn.active, .sem-tab-btn.active {
+color: #1e3a8a;
+border-bottom-color: var(--accent-color);
+}
+
+/* ==========================================================
+9. TABLES & SESSION CARDS
+========================================================== */
+.custom-table, .au-table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+background: #ffffff;
+border-radius: 8px;
+overflow: hidden;
+}
+
+.custom-table th, .au-table th {
+background: linear-gradient(90deg, #0f2c59 0%, #1e3a8a 100%);
+color: #ffffff;
+font-weight: 600;
+padding: 12px 18px;
+text-align: left;
+font-size: 0.88rem;
+}
+
+.custom-table td, .au-table td {
+padding: 12px 18px;
+font-size: 0.88rem;
+color: #1e293b;
+border-bottom: 1px solid #f1f5f9;
+}
+
+.custom-table tr:hover, .au-table tr:hover {
+background: #f0f9ff;
+}
+
+/* Old Question Paper Exam Sessions */
+.exam-session-card {
+background: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 10px;
+margin-bottom: 25px;
+overflow: hidden;
+box-shadow: var(--shadow-sm);
+transition: box-shadow 0.3s ease;
+}
+
+.exam-session-card:hover {
+box-shadow: var(--shadow-md);
+}
+
+.exam-session-header {
+background: linear-gradient(90deg, #0f2c59 0%, #1e3a8a 100%);
+color: #ffffff;
+padding: 12px 20px;
+font-size: 0.95rem;
+font-weight: 600;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.exam-session-header i {
+color: var(--accent-color);
+}
+
+/* Badges & Buttons */
+.badge {
+display: inline-block;
+padding: 4px 10px;
+border-radius: 12px;
+font-size: 0.73rem;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.3px;
+}
+
+.badge-new {
+background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+color: #ffffff;
+box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);
+}
+
+.badge-imp {
+background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+color: #ffffff;
+box-shadow: 0 2px 6px rgba(239, 68, 68, 0.3);
+}
+
+.badge-tag {
+background: #e0f2fe;
+color: #0369a1;
+border: 1px solid #bae6fd;
+font-weight: 600;
+}
+
+.btn-sm, .btn-action {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+padding: 7px 16px;
+background: var(--primary-gradient);
+color: #ffffff;
+border-radius: 20px;
+font-size: 0.8rem;
+font-weight: 600;
+border: none;
+text-decoration: none;
+cursor: pointer;
+box-shadow: 0 3px 8px rgba(37, 99, 235, 0.25);
+transition: all 0.25s ease;
+}
+
+.btn-sm:hover, .btn-action:hover {
+transform: translateY(-2px);
+box-shadow: 0 5px 12px rgba(37, 99, 235, 0.35);
+background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+}
+
+/* ==========================================================
+10. FOOTER
+========================================================== */
+footer {
+background: linear-gradient(180deg, #071325 0%, #091e3e 100%);
+color: #ffffff;
+padding: 45px 5% 20px 5%;
+margin-top: 60px;
+border-top: 4px solid var(--accent-color);
+}
+
+.footer-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 30px;
+margin-bottom: 35px;
+}
+
+.footer-col h4 {
+font-size: 1.05rem;
+margin-bottom: 16px;
+position: relative;
+padding-bottom: 8px;
+color: #ffffff;
+font-weight: 700;
+}
+
+.footer-col h4::after {
+content: '';
+position: absolute;
+left: 0;
+bottom: 0;
+width: 38px;
+height: 3px;
+background: var(--accent-color);
+border-radius: 2px;
+}
+
+.footer-col ul {
+list-style: none;
+}
+
+.footer-col ul li {
+margin-bottom: 10px;
+font-size: 0.86rem;
+opacity: 0.85;
+}
+
+.footer-col ul li a {
+transition: all 0.25s ease;
+}
+
+.footer-col ul li a:hover {
+color: var(--accent-color);
+padding-left: 4px;
+}
+
+.footer-bottom {
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+padding-top: 20px;
+text-align: center;
+font-size: 0.83rem;
+color: #cbd5e1;
+opacity: 0.8;
+}
+
+/* ==========================================================
+11. RESPONSIVE DESIGN
+========================================================== */
+@media (max-width: 900px) {
+.main-container {
+grid-template-columns: 1fr;
+}
+
+.sidebar {
+    position: static;
+    margin-bottom: 20px;
+}
+
+.header-container {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+nav ul {
+    flex-wrap: wrap;
+}
+
+
+}
+
+@media (max-width: 600px) {
+.top-bar {
+flex-direction: column;
+align-items: flex-start;
+}
+
+.coe-message {
+    flex-direction: column;
+    text-align: center;
+}
+
+.brand {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+
+}

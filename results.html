@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results | BVCITS(A) Examinations</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="top-bar-info">
+            <span><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</span>
+            <span><i class="fa-solid fa-phone"></i> +91 9505174999</span>
+             <span><i class="fa-solid fa-location-dot"></i> Amalapuram, 533221</span>
+        </div>
+        <div class="top-bar-links">
+            <a href="https://examsportal.bvcits.edu.in/examcell/"><i class="fa-solid fa-user-graduate"></i> Student Login</a>
+            <a href="https://examsportal.bvcits.edu.in/examcell/"><i class="fa-solid fa-lock"></i> Staff Login</a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo"><img src="./images/logo.jpeg" alt="BVCITS Logo"> </i></div>
+                <div class="brand-text"><h1>B V C Institute of Technology & Science(A)</h1> 
+                    <p><b><center>(An Autonomoud Institution)</center></b></p>
+                    <p>Contorller of Examinations</p> </div>
+            </div>
+
+                <nav>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html">Notification</a></li>
+                    <li><a href="model-question-papers.html">Model Papers</a></li>
+                    <li><a href="old-question-papers.html">Old Papers</a></li>
+                    <li><a href="results.html" class="active">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title Banner -->
+    <div class="page-banner">
+        <div class="banner-content">
+            <h2>Results</h2>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="index.html">Examinations</a> / <span>Results</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="main-container">
+        
+        <!-- Left Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-title">Examinations Menu</div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fa-solid fa-circle-info"></i> Overview</a></li>
+                <li><a href="examination-notification.html"><i class="fa-solid fa-bullhorn"></i> Examination Notification</a></li>
+                <li><a href="model-question-papers.html"><i class="fa-solid fa-file-lines"></i> Model Question Papers</a></li>
+                <li><a href="old-question-papers.html"><i class="fa-solid fa-folder-open"></i> Old Question Papers</a></li>
+                <li><a href="results.html" class="active"><i class="fa-solid fa-chart-column"></i> Results</a></li>
+                <li><a href="team.html"><i class="fa-solid fa-users"></i> Team</a></li>
+            </ul>
+        </aside>
+
+        <!-- Right Main Content Area -->
+        <main class="content-card">
+            
+            <div class="section-header">
+                <h3><i class="fa-solid fa-square-poll-vertical"></i> Examination Results</h3>
+            </div>
+
+            <!-- Authentic Description as per BVCITS(A) Site -->
+            <p style="margin-bottom: 15px; color: var(--dark-text); font-size: 0.95rem;">
+                The results process at BVCITS(A) is designed to ensure accuracy, transparency, and timely publication of semester examination results. After the completion of semester examinations, answer scripts are evaluated under the supervision of the Controller of Examinations.
+            </p>
+            <p style="margin-bottom: 25px; color: var(--light-text); font-size: 0.9rem;">
+                Students can access their examination results below. Overall, the results process emphasizes digital access, confidentiality, fairness in evaluation, and quick result declaration to support students' academic planning and career progression.
+            </p>
+
+            <!-- Search Filter Bar -->
+            <div class="filter-wrapper" style="margin-bottom: 20px;">
+                <div class="filter-group">
+                    <label style="font-weight: 600; font-size: 0.85rem;">🔍 Search Results Notification:</label>
+                    <input type="text" id="result-search-input" placeholder="Type course or semester name (e.g. B.Tech, MBA, MCA)..." onkeyup="searchResultsTable()" style="width: 100%; padding: 10px; border: 1px solid var(--border-color); border-radius: 6px; font-size: 0.9rem; outline: none;">
+                </div>
+            </div>
+
+            <!-- Exact BVCITS Results Table -->
+            <table class="custom-table" id="bvcits-results-table">
+                <thead>
+                    <tr>
+                        <th style="width: 8%;">S.No</th>
+                        <th style="width: 72%;">Results Notification</th>
+                        <th style="width: 20%; text-align: center;">Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><strong>B.Tech IV Semester End Examinations Regular/Supplementary Apr, 2026</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><strong>B.Tech II Semester End Examinations Regular/Supplementary May, 2026</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><strong>MBA & MCA II Semester Regular Examination Results</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><strong>B.Pharmacy I Semester End Examinations Regular Results</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><strong>M.Tech IV Semester End Examinations Regular Results</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><strong>Diploma V Semester End Examinations Regular/Supplementary Results</strong></td>
+                        <td style="text-align: center;">
+                            <a href="#" class="btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Click here</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Revaluation Information Notice Box -->
+            <div style="margin-top: 35px; background: #f8fafc; border-left: 4px solid var(--accent-color); padding: 20px; border-radius: 6px; border: 1px solid var(--border-color);">
+                <h4 style="color: var(--primary-color); font-size: 0.98rem; margin-bottom: 8px;">
+                    <i class="fa-solid fa-circle-info"></i> Revaluation & Script Viewing Guidelines
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--light-text); line-height: 1.7;">
+                    Students who wish to apply for Revaluation or Personal Verification of answer scripts must apply through the portal or Examination Cell within the specified deadline mentioned in the respective results notification.
+                </p>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Official Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>B V C Institute of Technology & Science(A)</h4>
+                <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">
+                    Amalapuram, Konaseema Dt, Andhra Pradesh, India - 533221.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Examinations</h4>
+                <ul>
+                    <li><a href="index.html">Overview</a></li>
+                    <li><a href="examination-notification.html">Examination Notification</a></li>
+                    <li><a href="model-question-papers.html">Model Question Papers</a></li>
+                    <li><a href="old-question-papers.html">Old Question Papers</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> coe@bvcits.edu.in</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 9505174999</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 BVCITS. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Filter Script -->
+    <script>
+        function searchResultsTable() {
+            var input = document.getElementById("result-search-input");
+            var filter = input.value.toLowerCase();
+            var table = document.getElementById("bvcits-results-table");
+            var tr = table.getElementsByTagName("tr");
+
+            for (var i = 1; i < tr.length; i++) {
+                var td = tr[i].getElementsByTagName("td")[1];
+                if (td) {
+                    var txtValue = td.textContent || td.innerText;
+                    if (txtValue.toLowerCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

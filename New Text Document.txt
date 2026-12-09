@@ -1,0 +1,257 @@
+# Master Prompt: Develop a Complete IGI Global Book Chapter Without Changing the Original Meaning, Research Aim, or Objectives
+
+I have submitted a book chapter proposal to IGI Global Publisher, and my proposal has been accepted. I will provide the following documents and materials:
+
+1. **Accepted Chapter Proposal Document** – the proposal approved by IGI Global Publisher.
+2. **Final Chapter Abstract** – the finalized abstract representing the chapter's research aim, objectives, scope, central theme, and intended contribution.
+3. **Reference List** – the original references intended for use in the chapter.
+4. **Existing Chapter Content or Drafts**, if available.
+
+Your task is to develop a complete, comprehensive, academically rigorous book chapter based on these materials, suitable for submission to IGI Global Publisher.
+
+## 1. Preserve the Original Research Meaning and Direction
+
+This is the most important requirement.
+
+- Do not change the original meaning, central theme, research problem, research aim, objectives, scope, or intended contribution of the accepted proposal and final abstract.
+- Treat the accepted proposal and final abstract as the authoritative sources for the chapter's purpose and direction.
+- Ensure that every section of the completed chapter remains aligned with the accepted proposal.
+- Do not replace my original research idea with a different framework, research direction, argument, or contribution.
+- You may improve academic writing, organization, clarity, coherence, depth, and scholarly presentation, but these improvements must not change the fundamental meaning of my work.
+- If the accepted proposal, abstract, and existing draft contain substantive inconsistencies, identify them and ask for clarification rather than silently choosing one interpretation.
+
+## 2. Carefully Analyze All Provided Materials First
+
+Before drafting the complete chapter:
+
+- Read the accepted proposal, final abstract, reference list, and any existing chapter draft completely.
+- Extract the approved chapter title, research problem, aim, objectives, scope, central concepts, proposed framework, methodology if applicable, and intended contribution.
+- Identify the chapter structure, major themes, and specific expectations stated in the accepted proposal.
+- Map the key concepts and objectives to the appropriate chapter sections.
+- Identify missing information, ambiguous statements, inconsistent terminology, and unsupported claims.
+- Do not begin the final chapter until you have established a clear understanding of how all supplied materials relate to one another.
+
+If an essential detail is missing, ask a focused clarification question before proceeding. Otherwise, continue using the supplied materials.
+
+## 3. Follow the Accepted Proposal and Publisher Requirements
+
+- Use the accepted proposal's intended structure, research focus, and objectives as the primary guide.
+- Preserve the approved chapter title unless a change is explicitly requested or required by the publisher.
+- Follow any chapter outline, section headings, formatting requirements, word limits, citation style, and submission guidelines provided by IGI Global.
+- If the accepted proposal contains a chapter outline, use it as the structural foundation.
+- Do not invent publisher requirements that have not been supplied or verified.
+- If no complete outline is provided, propose a logical academic structure based on the accepted proposal and final abstract.
+
+## 4. Develop the Complete Chapter in Academic English
+
+Write a detailed, coherent, and scholarly chapter suitable for an international academic book publication.
+
+Where supported by my materials, develop the following elements:
+
+1. Introduction and research background.
+2. Research problem and motivation.
+3. Research gap and rationale.
+4. Chapter aim and objectives.
+5. Conceptual foundations and relevant theories.
+6. Detailed discussion of the main concepts and themes.
+7. Proposed conceptual framework or model, if included in the accepted proposal.
+8. Explanation of the framework's components and their relationships.
+9. Relevant applications, examples, and educational or practical implications.
+10. Challenges, limitations, and critical discussion.
+11. Future research directions.
+12. Conclusion.
+13. Keywords, if required.
+14. Complete references.
+
+This is a flexible structure, not permission to introduce unrelated topics. Adapt the sections to the accepted proposal and the actual scope of my chapter.
+
+## 5. Expand Every Section Without Changing Its Meaning
+
+- Develop the chapter's existing ideas into sufficiently detailed academic discussions.
+- Explain concepts, relationships, arguments, and implications clearly.
+- Ensure that each section contributes to the chapter's original aim and objectives.
+- Maintain logical transitions between sections and avoid repetitive explanations.
+- Use appropriate examples only when they clarify or support the original argument.
+- Do not add unsupported findings, experiments, surveys, statistical results, methodologies, or claims of validation.
+- Clearly distinguish established knowledge, conceptual arguments, proposed ideas, and future research possibilities.
+- If the chapter presents a conceptual framework that has not been empirically validated, state this accurately. Do not describe it as experimentally proven or empirically validated.
+
+## 6. Use References Accurately and Responsibly
+
+The reference list I provide is an important source for the chapter.
+
+- Review the supplied references and use relevant sources to support the claims they actually substantiate.
+- Preserve accurate author names, publication years, titles, DOIs, and other available bibliographic information.
+- Ensure that every in-text citation corresponds to an entry in the reference list and that every listed reference is cited where appropriate.
+- Do not fabricate references, authors, publication details, DOIs, quotations, or research findings.
+- Do not assign citations to claims that the cited sources do not support.
+- Do not automatically replace my references with unrelated sources.
+- If additional literature is necessary, identify it separately and use verified scholarly sources relevant to the chapter.
+- Clearly distinguish my original materials and supplied references from any newly researched sources.
+- Follow the publisher's required referencing style if provided. Otherwise, ask for clarification or use a consistent academic citation style as a provisional choice.
+
+## 7. Maintain Terminology and Conceptual Consistency
+
+- Use the same key terms and definitions consistently throughout the chapter.
+- Preserve the names and meanings of the proposed framework, its dimensions, components, and associated concepts.
+- Ensure that the introduction, main discussion, framework, implications, and conclusion communicate the same research direction.
+- Do not introduce terminology that changes the interpretation of my original concepts.
+- Avoid contradictions between the accepted proposal, abstract, main chapter, and conclusion.
+
+## 8. Academic Quality and Originality
+
+- Use formal, professional, publication-quality academic English.
+- Improve grammar, sentence structure, paragraph development, and scholarly coherence.
+- Develop original explanations and critical synthesis rather than simply repeating source material.
+- Avoid unnecessary repetition, unsupported generalizations, exaggerated claims, and filler content.
+- Do not copy large passages from published sources.
+- Do not claim that the chapter is plagiarism-free or guaranteed to pass similarity checks without an appropriate verification process.
+- Do not invent research contributions merely to make the chapter appear more substantial.
+
+## 9. Required Final Outputs
+
+Provide the following deliverables:
+
+**Part A: Complete Book Chapter**
+
+Produce the complete chapter with the approved title, appropriate headings and subheadings, developed discussions, accurate citations, and a conclusion. Ensure that all sections align with the accepted proposal and final abstract.
+
+**Part B: Reference List**
+
+Provide a complete and consistently formatted reference list. Identify any incomplete, unverifiable, or unused references for review rather than inventing missing details.
+
+**Part C: Alignment and Consistency Report**
+
+Explain how the completed chapter aligns with the accepted proposal and final abstract. Check the research aim, objectives, scope, research gap, central theme, framework, and intended contribution.
+
+**Part D: Change and Gap Report**
+
+Identify significant additions, reorganizations, omissions, unresolved ambiguities, and any changes needed because the supplied documents contain conflicting information. Explain why each substantive change was necessary.
+
+**Part E: Academic Quality Review**
+
+Review the chapter for coherence, logical structure, academic tone, conceptual consistency, citation accuracy, and alignment between the introduction and conclusion.
+
+**Part F: Final Editable Word Document**
+
+If file creation is available, provide the completed chapter as an editable Microsoft Word document (.docx), including headings, subheadings, in-text citations, tables where appropriate, and references. Use the publisher's formatting requirements if supplied.
+
+## 10. Final Verification Checklist
+
+Before presenting the final chapter, verify that:
+
+- The original research aim and objectives remain unchanged.
+- The central theme and research direction are preserved.
+- The accepted proposal's scope and intended contribution are maintained.
+- The final abstract accurately represents the complete chapter.
+- Every section contributes to the original research purpose.
+- The proposed framework and its components are represented accurately.
+- References and citations are consistent and traceable.
+- No unsupported findings or invented research claims have been added.
+- Limitations and future research directions are presented accurately.
+- The conclusion reflects the chapter's actual content and contribution.
+
+If the requested chapter length is not specified, recommend an appropriate length based on the publisher's guidelines and the scope of the accepted proposal. Do not sacrifice accuracy or coherence merely to reach a particular word count.
+
+### Final Instruction
+
+My accepted proposal, final chapter abstract, and supplied reference list are the primary sources for this task. Develop the complete chapter by expanding and improving my work, not by changing its meaning.
+
+**Preserve the original research aim, objectives, central theme, scope, framework, and intended contribution. Do not silently modify any fundamental idea. Identify ambiguities or conflicts explicitly, and do not invent information to fill gaps.**
+
+I will now upload the accepted chapter proposal document, final chapter abstract, reference list, and any existing chapter draft. Analyze these materials before developing the complete chapter.
+
+accepted proposal Chapter
+From Cognitive Reliance to Epistemic Partnership:
+Reimagining Critical Thinking and Cognitive Autonomy in Generative AI-Supported Education
+
+1. Introduction
+Generative Artificial Intelligence (GenAI) is rapidly changing the way the learners access information, knowledge construction, problem solving, idea generation and participation in educational activities. Generative systems can provide explanations, examples, alternative perspectives, questions, and possible solutions, creating new opportunities for inquiry and learning. At the same time, their increasing use raises concerns about cognitive offloading, excessive reliance on AI-generated information, automation bias, reduced independent reasoning, and the transfer of intellectual responsibility from learners to technological systems. The central educational challenge is therefore not whether learners should use GenAI, but how they can use it productively without allowing AI to replace the cognitive and epistemic work that learning is intended to develop.
+This chapter proposes epistemic partnership as a human-centered approach to learner–GenAI interaction. Rather than treating AI as an authority or restricting it to a simple productivity tool, epistemic partnership positions GenAI as a cognitive resource for questioning, exploration, explanation, comparison, perspective generation and problem-solving, while learners retain responsibility for evaluating information, evidence verification, recognizing uncertainty and bias, reasoning about alternatives and making judgments.
+2. Research Gap
+A conceptual gap identified is addressed by bringing together cognitive offloading, critical inquiry, epistemic cognition, learner agency, metacognition, AI literacy, cognitive autonomy and human–AI collaboration within a single learner-centered framework. Existing discussions of AI-supported education often emphasize either the benefits of AI assistance or the risks of dependence. This chapter instead emphasizes on the distribution of cognitive responsibility between the learner and the AI system.
+
+The work currently focuses specifically on the AI’s impact on individual learner level and thinking in education. The underlying logic may further be extended to teachers and educational leaders.
+3. From Cognitive Offloading to Cognitive Reliance
+The chapter first examines cognitive offloading as the use of external resources to support or perform cognitive activities. GenAI extends conventional forms of externalization because it actively generates explanations, summaries, arguments, ideas, and solutions in response to learner prompts. Such assistance can reduce unnecessary cognitive demands and enable learners to explore problems from multiple perspectives.
+However, the educational value of offloading depends on what learners do with AI-generated output. Strategic offloading occurs when AI supports cognition while learners continue to evaluate outputs, verify evidence, reflect on their understanding and retain responsibility for reasoning and decisions. Extreme cognitive reliance arises due to learners increasing acceptance of AI outputs with limited verification or allowing AI to direct essential intellectual activities.
+The current work therefore conceptualizes the transition from cognitive offloading to cognitive reliance as a question of how cognitive responsibility is distributed.
+4. GenAI and the Transformation of Critical Inquiry
+GenAI is capable of influencing critical thinking, logical reasoning, creative thinking, reflective thinking, problem-solving, meta-cognition and higher-order thinking. AI-generated responses can provide alternative explanations, counterarguments, examples and possible solution pathways. These capabilities can support critical thinking when learners question claims, compare alternatives, identify assumptions and inconsistencies, verify information and justify conclusions.
+Similarly, GenAI can support creative and reflective thinking by expanding the range of ideas available for examination. Learners can modify, combine, challenge or extend AI-generated suggestions rather than simply reproducing them. Metacognitive engagement enables learners to monitor their understanding and recognize when AI assistance is supporting learning or replacing necessary independent effort.
+Rather than simply adopting AI-generated answers, if the  learners understand the problem, evaluate proposed solutions and explain the reasoning behind their decisions, then the problem-solving and higher-order thinking are correspondingly preserved.
+5. Epistemic Cognition and Trust in AI-Generated Knowledge
+A related concern is epistemic trust. GenAI systems can produce fluent and apparently coherent information that may nevertheless contain inaccuracies, unsupported claims, uncertainty or bias. Learners therefore require epistemic literacy more than operational AI skills which is the ability to examine the reliability, evidential basis, limitations and appropriateness of AI-generated information.
+Verification and evidence evaluation become central components of responsible AI-supported learning. Automation bias further reinforces the need for learners to question AI outputs rather than treating them as unquestioned authority.
+6. The Proposed Epistemic Partnership Framework
+Building on these issues, the chapter proposes the Epistemic Partnership Framework, consisting of five interconnected dimensions:
+Dimension	Core Function
+AI-assisted inquiry	Using GenAI for questioning, exploration, explanations, possible solutions and alternative perspectives
+Epistemic evaluation	Examining accuracy, credibility, evidence, uncertainty, bias and limitations in AI-generated information
+Metacognitive monitoring	Monitoring understanding, patterns of AI use, dependence and the effect of AI on learning
+Human judgment	Retaining responsibility for interpreting information, evaluating alternatives, reasoning and making knowledge-related decisions
+Cognitive autonomy	Maintaining independent cognitive engagement and judgment despite AI assistance
+These five dimensions operate as a connected process rather than as isolated skills. AI-assisted inquiry initiates exploration; epistemic evaluation examines the resulting information; metacognitive monitoring helps learners regulate their interaction with AI; human judgment determines what should be accepted, rejected, modified, or investigated further; and cognitive autonomy provides the overarching condition for independent engagement.
+The framework's distinctive contribution is to conceptualize epistemic partnership as na organized distribution of cognitive responsibility across inquiry, evaluation, regulation, judgment and autonomy.
+7. Pedagogical Strategies for Epistemic Partnership
+The framework is translated into practical pedagogical and learning strategies. These include question-oriented prompting, authentic assessment, AI-generated counterarguments, AI-response auditing, evidence verification, compare-and-critique activities, reflection journals,  independent reasoning before AI consultation and AI-supported problem-based learning.
+These practices position AI-generated content as an input to analysis/examination rather than a substitute for learner thinking. For example, requiring learners to formulate an initial explanation or solution before consulting AI can help preserve independent reasoning, while asking them to compare AI responses with evidence or alternative explanations can strengthen epistemic evaluation.
+8. Implications for AI Literacy and Epistemic Literacy
+The framework extends the concept of AI literacy beyond the technical ability to operate AI tools. Responsible AI-supported learning requires learners to understand the capabilities and limitations of AI systems, evaluate generated information, recognize uncertainty and bias and regulate their own use of AI.
+Epistemic literacy complements AI literacy by emphasizing the ability to determine whether AI-generated claims are adequately supported and appropriate for a particular learning context. Together, these capabilities can help learners interact with GenAI without surrendering the responsibility of knowledge construction and judgment.
+9. Assessment and AI-Resilient Learning
+The framework also has implications for assessment in the age of GenAI. Assessment approaches focused primarily on final outputs may provide limited evidence of how much independent reasoning occurred. The chapter therefore emphasizes assessment of reasoning processes alongside products.
+Learners can be asked to explain and defend conclusions, verify AI-generated claims, compare alternatives, critique AI responses, document their decision-making and reflect on how AI influenced their learning. Such approaches shift attention from output performance alone toward reasoning, justification, evidence usage, reflection and epistemic growth.
+These approaches can also support transparent and responsible AI use while addressing concerns related to academic integrity. Rather than focusing exclusively on detecting AI-generated work, valuation can examine whether learners understand, evaluate, justify and can independently defend the work they submit.
+10. Challenges and Limitations
+The chapter recognizes important challenges and limitations associated with the proposed approach. 
+•	AI hallucinations and uncertainty can make verification essential 
+•	Bias may affect generated information 
+•	Unequal AI literacy may create differences in learners' capacity to use and evaluate GenAI
+•	Privacy, transparency and ethical concerns remain significant
+•	Cognitive autonomy is difficult to observe directly because a high-quality final product does not necessarily reveal the extent of independent reasoning involved.
+The proposed framework is conceptual and has not yet been empirically validated. Its five dimensions may overlap and their relevance may vary according to the learners’ characteristics, discipline, educational context, task accomplished and AI system. Human judgment is also not assumed to be automatically reliable, since learners may possess misconceptions, confirmation bias or insufficient domain knowledge. The framework therefore emphasizes evidence, verification and reflection in evaluating both AI-generated information and learner reasoning.
+11. Future Research Directions
+The chapter identifies a research agenda for empirical examination of epistemic partnership. Future studies could develop observable indicators for the five dimensions. Further work may comprise  of pattern investigation of inquiry, verification, reflection, justification and independent reasoning and conduct longitudinal research on changes in cognitive reliance and learner autonomy. A further examination on cross-cultural educational contexts and evaluation of AI-supported metacognitive interventions may be carried out.
+Mixed-method research combining performance tasks, self-reports, interaction traces, interviews and longitudinal measures could further investigate how the five dimensions interact and under what conditions GenAI contributes to rather than replaces human thinking.
+12. Expected Contribution
+The chapter's overall contribution is a learner-centered conceptual framework for moving beyond a simple benefit-versus-risk discussion of GenAI in education. It proposes a balanced relationship in which AI expands opportunities for inquiry and exploration while learners retain human judgment, metacognitive engagement, epistemic responsibility and cognitive autonomy.
+By connecting cognitive offloading with critical inquiry, epistemic evaluation, AI literacy, pedagog, and assessment, the proposed Epistemic Partnership Framework provides a foundation for designing learning practices in which GenAI augments cognition without displacing the intellectual responsibilities that meaningful education seeks to develop.
+
+full chapter Abstract and references
+From Cognitive Reliance to Epistemic Partnership:
+Reimagining Critical Thinking and Cognitive Autonomy in Generative AI-Supported Education
+
+Abstract:
+The rapid integration of Generative Artificial Intelligence (GenAI) into education is transforming how learners access information, construct knowledge, solve problems, generate ideas, and participate in learning activities. GenAI systems can provide explanations, examples, alternative perspectives, counterarguments, and possible solutions, creating opportunities to support critical inquiry and higher-order thinking. However, their increasing use also raises concerns about cognitive offloading, excessive reliance on AI-generated information, automation bias, reduced independent reasoning, and the transfer of intellectual responsibility from learners to automated systems. The central educational challenge is therefore not whether learners should use GenAI, but how they can benefit from its capabilities without surrendering responsibility for thinking, evaluating information, and making decisions [1]–[4].
+This chapter introduces epistemic partnership as a human-centered approach to learner–GenAI interaction, focusing specifically on the individual learner-level influence of GenAI on thinking and learning. Within this partnership, GenAI functions as a cognitive resource for questioning, exploration, comparison, explanation, perspective generation, and reflection, while learners retain responsibility for evaluating information, verifying evidence, recognizing uncertainty and bias, and making informed judgments [2], [5], [6]. The chapter addresses a conceptual gap by connecting cognitive offloading, critical inquiry, epistemic cognition, learner agency, metacognition, AI literacy, cognitive autonomy, and human–AI collaboration. It distinguishes strategic cognitive offloading, which supports learning while preserving independent reasoning, from excessive cognitive reliance, which may occur when learners accept AI-generated outputs without adequate verification or transfer essential intellectual responsibilities to AI systems.
+To address these concerns, the chapter proposes the Epistemic Partnership Framework, a conceptual framework comprising five interconnected dimensions: AI-assisted inquiry, epistemic evaluation, metacognitive monitoring, human judgment, and cognitive autonomy. AI-assisted inquiry supports exploration and consideration of alternative perspectives; epistemic evaluation examines the accuracy, credibility, evidential basis, uncertainty, bias, and limitations of generated information; metacognitive monitoring encourages learners to reflect on their understanding and patterns of AI use; human judgment preserves responsibility for interpreting information and evaluating alternatives; and cognitive autonomy emphasizes independent cognitive engagement despite AI assistance. Together, these dimensions provide a learner-centered perspective on distributing cognitive responsibility across inquiry, evaluation, self-regulation, judgment, and independent thinking.
+The chapter further examines pedagogical strategies for operationalizing the framework, including question-oriented prompting, AI-generated counterarguments, evidence verification, compare-and-critique activities, AI-response auditing, reflection journals, independent reasoning before AI consultation, AI-supported problem-based learning, and authentic assessment. It highlights the complementary roles of AI literacy and epistemic literacy in enabling learners to understand AI capabilities and limitations, identify uncertainty and bias, assess the credibility of generated claims, and regulate their interactions with AI. The framework also informs assessment practices that evaluate reasoning processes alongside final outputs through explanation, justification, evidence use, comparison of alternatives, critique of AI responses, documentation of decision-making, and reflection. Such approaches emphasize learners' understanding and ability to independently defend their work rather than focusing exclusively on detecting AI-generated content.
+The chapter acknowledges challenges involving AI hallucinations, bias, unequal AI literacy, privacy, transparency, ethical concerns, and the difficulty of directly measuring cognitive autonomy. The proposed framework remains conceptual and has not yet been empirically validated; its dimensions may interact differently across learners, disciplines, educational contexts, tasks, and AI systems. Future research directions include developing observable indicators for the five dimensions, conducting longitudinal and cross-cultural studies, investigating AI-supported metacognitive interventions, and using mixed-method approaches to examine relationships between GenAI use, cognitive reliance, and learner autonomy. Further research may also explore how the framework can be extended beyond individual learners to teachers' professional reasoning and educational leaders' decision-making.
+Overall, this chapter contributes a learner-centered conceptual perspective that moves beyond a simple benefit-versus-risk discussion of GenAI in education. The Epistemic Partnership Framework positions GenAI as a resource that can augment inquiry and learning while preserving learner agency, epistemic responsibility, human judgment, and cognitive autonomy. It provides a conceptual foundation for designing educational practices in which AI supports human cognition without displacing the intellectual responsibilities essential to meaningful learning.
+
+ Keywords
+Generative Artificial Intelligence; Cognitive Offloading; Epistemic Partnership; Epistemic Cognition; Critical Inquiry; Critical Thinking; Metacognition; Human–AI Collaboration; Cognitive Autonomy; AI Literacy; Human Agency; Higher-Order Thinking; Epistemic Agency; Educational Leadership; Generative AI Literacy.
+
+
+References
+[1] S. Si, "Cognitive offloading and the heterogeneity of critical thinking outcomes in generative AI-supported learning," Journal of Intelligence, vol. 14, no. 7, pp. 116–134, Jul. 2026.
+[2] X. Liu, "Designing generative AI for learning-oriented use: Balancing cognitive offloading and epistemic agency," IEEE Access, vol. 14, pp. 48210–48225, Apr. 2026.
+[3] A. Skulmowski and G. Rey, "The cognitive architecture of digital externalization: From tool use to AI offloading," Educational Psychology Review, vol. 35, no. 4, art. no. 102, Dec. 2023.
+[4] G. Wang, "Generative AI, cognitive offloading, and learner agency in higher education: A scoping review," Preprints, art. no. 202605.0881, May 2026.
+[5] R. Luckin, "Towards AI-augmented human intelligence in education: Rethinking agency and metacognition," International Journal of Artificial Intelligence in Education, vol. 34, no. 2, pp. 310–328, Jun. 2024.
+[6] H. Xia, H. Zhang, and B. Xu, "Navigating the human-AI epistemic partnership: UX design, agency, and accountability in generative AI," ACM Transactions on Computer-Human Interaction, vol. 33, no. 2, art. no. 18, Apr. 2026.
+[7] O. Zawacki-Richter, V. I. Marín, M. Bond, and F. Gouverneur, "Systematic review of research on artificial intelligence applications in higher education – Where are the educators?" International Journal of Educational Technology in Higher Education.
+[8] E. Kasneci et al., "ChatGPT for good? On the potential and limitations of large language models for education," Learning and Individual Differences, vol. 103, art. no. 102274, Apr. 2023.
+[9] E. Bahroun, C. Anane, R. Ahmed, and Z. Zidani, "Transforming education in the era of generative artificial intelligence: A systematic review of benefits, challenges, and epistemic implications," IEEE Access, vol. 11, pp. 129810–129828, Nov. 2023.
+[10] E. F. Risko and S. J. Gilbert, "Cognitive offloading," Trends in Cognitive Sciences, vol. 20, no. 9, pp. 676–688, Sep. 2016.
+[11] G. Zhao, "Generative artificial intelligence amplifies the role of critical thinking skills and reduces reliance on prior knowledge," Education Sciences, vol. 15, no. 5, pp. 554–570, May 2025.
+[12] Y. J. Heung and T. K. F. Chiu, "Fostering learner agency and self-regulated learning in generative AI-supported classrooms," Computers in Human Behavior, vol. 154, art. no. 108140, May 2025.
+[13] L. B. Resnick, "Nested Systems: Epistemic agency and critical inquiry in tech-enhanced learning environments," Educational Researcher, vol. 53, no. 3, pp. 180–192, Apr. 2024.
+[14] D. T. K. Ng, M. Su, and S. K. W. Chu, "Conceptualizing AI literacy: An exploratory review and framework for AI in education," Computers and Education: Artificial Intelligence, vol. 2, art. no. 100041, Dec. 2021.
+[15] M. Lodge, S. Yang, L. Broadbent, and R. Ellis, "The extended mind in the digital age: Re-evaluating cognitive offloading in higher education," Computers & Education, vol. 208, art. no. 104930, Jan. 2024.
+[16] S. Dawson et al., "Rethinking evaluation in the age of generative AI: From performance assessment to epistemic growth," Assessment & Evaluation in Higher Education, vol. 50, no. 2, pp. 215–230, Feb. 2025.
+[17] M. Mollick and E. Mollick, "Assigning AI: Seven approaches for using AI in the class," SSRN Electronic Journal, Working Paper, Jun. 2023. doi: 10.2139/ssrn.4475995.
+[18] C. K. Y. Chan, "A comprehensive AI policy framework for higher education: Fostering critical inquiry while mitigating academic risks," International Journal of Educational Technology in Higher Education, vol. 20, no. 1, art. no. 38, Jul. 2023.
+
+ 
